@@ -1,0 +1,7 @@
+from pymol import cmd
+
+com1 = cmd.centerofmass("molecule1")
+com2 = cmd.centerofmass("molecule2")
+
+dist = ((com1[0]-com2[0])**2 + (com1[1]-com2[1])**2 + (com1[2]-com2[2])**2)**0.5
+print("COM distance:", dist)
